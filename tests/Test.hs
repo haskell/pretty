@@ -655,7 +655,7 @@ check_invariants = do
     ==>  layout1 <> (line1 $$ nest k2' lineK)
    When k1 - k2' < 0, we need to layout lineK with negative indentation
 
-   Here is a quick check property to ducment this.
+   Here is a quick check property to document this.
 -}
 prop_negative_indent :: CDoc -> Property
 prop_negative_indent cdoc = noNegNest cdoc ==> noNegSpaces (buildDoc cdoc)
@@ -759,7 +759,7 @@ punctuateDef p ps =
     let (dsInit,dLast) = (init ps, last ps) in
     map (\d -> d <> p) dsInit ++ [dLast]
 
--- (4) QuickChecking improvments and bug fixes
+-- (4) QuickChecking improvements and bug fixes
 -- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 {-

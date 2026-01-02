@@ -33,7 +33,7 @@ dcoutts	e.g. using the Text builder or the new bytestring builder
 
 davidt_	dcoutts: So far it seems as fast but I need to do more testing, hence I haven't pushed anything yet
 
-davidt_	dcoutts: Yes adding PStr back in is one option but I also need to change LItString in GHC then to be backed by a bytestring which is a decent amount of work on a area thats already very boring
+davidt_	dcoutts: Yes adding PStr back in is one option but I also need to change LItString in GHC then to be backed by a bytestring which is a decent amount of work on a area that's already very boring
 
 davidt_	dcoutts: as long as speed isn't lost I still feel a type class is better, you can generate different outputs yes but a fixed TextDetails still fixes the storage which isn't as nice as a type class imho
 
