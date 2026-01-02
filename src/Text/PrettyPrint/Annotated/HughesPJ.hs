@@ -633,7 +633,7 @@ above (Above p g1 q1)  g2 q2 = above p g1 (above q1 g2 q2)
 above p@(Beside{})     g  q  = aboveNest (reduceDoc p) g 0 (reduceDoc q)
 above p g q                  = aboveNest p             g 0 (reduceDoc q)
 
--- Specfication: aboveNest p g k q = p $g$ (nest k q)
+-- Specification: aboveNest p g k q = p $g$ (nest k q)
 aboveNest :: RDoc a -> Bool -> Int -> RDoc a -> RDoc a
 aboveNest _                   _ k _ | k `seq` False = undefined
 aboveNest NoDoc               _ _ _ = NoDoc
@@ -1196,7 +1196,7 @@ renderDecoratedM startAnn endAnn txt docEnd =
 
   finalize (m,_) = m
 
--- | Accepte a document with unit annotations and convert it to a document
+-- | Accept a document with unit annotations and convert it to a document
 -- of an arbitrary annotated type.  Removes any existing annotations.
 unitDocToAnnotatedDoc :: Doc () -> Doc a
 unitDocToAnnotatedDoc (TextBeside AnnotStart d)
